@@ -105,7 +105,7 @@ add_executable(P26_11_28_yr_ex1 P26_11_28_yr_ex1/main.cpp
 add_executable(P26_12_03_dz_ex1 P26_12_03_dz_ex1/main.cpp
         P26_12_03_dz_ex1/MyStack.h)
 add_executable(P26_12_04_yr_ex1 P26_12_04_yr_ex1/main.cpp
-        P26_12_04_yr_ex1/Node.h
-)
+        P26_12_04_yr_ex1/Node.h)
+add_executable(P26_12_05_yr_ex1 P26_12_05_yr_ex1/main.cpp)
 
 
