@@ -35,7 +35,7 @@ void my_string::write_string() {
     std::cout << "Enter a text: " << std::endl;
     std::cin.getline(tmp, size);
 
-    if (strlen(tmp) +1 > length) {
+    if (strlen(tmp) + 1 > length) {
         delete[] string;
         length = strlen(tmp) + 1;
         string = new char[strlen(tmp) + 1]{};

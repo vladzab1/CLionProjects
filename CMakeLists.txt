@@ -89,5 +89,23 @@ add_executable(P26_11_14_yr_ex1 P26_11_14_yr_ex1/main.cpp
 add_executable(P26_11_14_yr_ex2 P26_11_14_yr_ex2/main.cpp
         P26_11_14_yr_ex2/Fraction.cpp
         P26_11_14_yr_ex2/Fraction.h)
+add_executable(P26_11_20_yr_ex1 P26_11_20_yr_ex1/main.cpp
+        P26_11_20_yr_ex1/MyString.cpp
+        P26_11_20_yr_ex1/MyString.h)
+add_executable(P26_11_21_yr_ex1 P26_11_21_yr_ex1/main.cpp
+        P26_11_21_yr_ex1/Test.h)
+add_executable( P26_11_21_yr_ex2  P26_11_21_yr_ex2/main.cpp)
+add_executable(P26_11_26_dz_ex1 P26_11_26_dz_ex1/main.cpp)
+add_executable(P26_11_27_yr_ex1 P26_11_27_yr_ex1/main.cpp
+        P26_11_27_yr_ex1/MyStack.h
+        P26_11_27_yr_ex1/MyQueue.h)
+add_executable(P26_11_28_yr_ex1 P26_11_28_yr_ex1/main.cpp
+        P26_11_28_yr_ex1/Node.h
+        P26_11_28_yr_ex1/List.h)
+add_executable(P26_12_03_dz_ex1 P26_12_03_dz_ex1/main.cpp
+        P26_12_03_dz_ex1/MyStack.h)
+add_executable(P26_12_04_yr_ex1 P26_12_04_yr_ex1/main.cpp
+        P26_12_04_yr_ex1/Node.h
+)
 
 
