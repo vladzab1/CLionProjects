@@ -106,6 +106,30 @@ add_executable(P26_12_03_dz_ex1 P26_12_03_dz_ex1/main.cpp
         P26_12_03_dz_ex1/MyStack.h)
 add_executable(P26_12_04_yr_ex1 P26_12_04_yr_ex1/main.cpp
         P26_12_04_yr_ex1/Node.h)
-add_executable(P26_12_05_yr_ex1 P26_12_05_yr_ex1/main.cpp)
+add_executable(P26_12_05_yr_ex1 P26_12_05_yr_ex1/main.cpp
+        P26_12_05_yr_ex1/Point.cpp
+        P26_12_05_yr_ex1/Point.h
+        P26_12_05_yr_ex1/Point3D.cpp
+        P26_12_05_yr_ex1/Point3D.h)
+add_executable(P26_12_05_yr_ex2 P26_12_05_yr_ex2/main.cpp
+        P26_12_05_yr_ex2/Student.cpp
+        P26_12_05_yr_ex2/Student.h
+        P26_12_05_yr_ex2/Aspirant.cpp
+        P26_12_05_yr_ex2/Aspirant.h)
+add_executable(P26_12_10_dz_ex1 P26_12_10_dz_ex1/main.cpp
+        P26_12_10_dz_ex1/Passport.cpp
+        P26_12_10_dz_ex1/Passport.h
+        P26_12_10_dz_ex1/ForeignPassport.cpp
+        P26_12_10_dz_ex1/ForeignPassport.h)
+add_executable(P26_12_11_yr_ex1 P26_12_11_yr_ex1/main.cpp
+        P26_12_11_yr_ex1/Animal.cpp
+        P26_12_11_yr_ex1/Animal.h
+        P26_12_11_yr_ex1/Bird.cpp
+        P26_12_11_yr_ex1/Bird.h
+        P26_12_11_yr_ex1/Fish.cpp
+        P26_12_11_yr_ex1/Fish.h)
+add_executable(P26_12_11_yr_ex2 P26_12_11_yr_ex2/main.cpp
+        P26_12_11_yr_ex2/Employee.cpp
+        P26_12_11_yr_ex2/Employee.h)
 
 

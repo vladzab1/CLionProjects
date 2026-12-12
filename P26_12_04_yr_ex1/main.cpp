@@ -8,17 +8,47 @@
 int main() {
    List<int> lst;
    lst.pushBack(12);
-   lst.pushBack(13);
-   lst.pushBack(14);
-   lst.pushBack(15);
-   lst.pushBack(16);
-   lst.pushBack(17);
+   lst.pushBack(11);
+   lst.pushBack(6);
+   lst.pushBack(3);
+   lst.pushBack(456);
+   lst.pushBack(512);
+   lst.PushFront(1);
+   lst.PushFront(666);
+   lst.PushFront(65);
+   lst.PushFront(13);
 
 
    lst.printForward();
+   lst.printBackward();
 
+   lst.insert(5, 111);
+   lst.printForward();
    std::cout << std::endl;
-   lst.erase(3);
 
+   lst.erase(3);
    lst.printForward();
+   std::cout << std::endl;
+
+   lst.popBack();
+   lst.popFront();
+   lst.printForward();
+   std::cout << std::endl;
+
+   lst.erase(8);
+   lst.printForward();
+   std::cout << std::endl;
+
+   lst.sort();
+   lst.printForward();
+   std::cout << std::endl;
+
+   List<int> lst2 = lst;
+   List<int> lst3 = std::move(lst2);
+   lst2 = lst;
+   lst3 = std::move(lst2);
+
+   lst2.printForward();
+   std::cout << std::endl;
+   lst3.printForward();
 }

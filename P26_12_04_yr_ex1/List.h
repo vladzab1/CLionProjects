@@ -1,6 +1,6 @@
 #pragma once
-
 #include "Node.h"
+#include <iostream>
 
 template<class T>
 class List
@@ -14,7 +14,7 @@ public:
     List(const List<T> &obj);
     List(List<T> &&obj);
     List<T> &operator=(const List<T> &obj);
-    List<T> &operator=(List<T> &&boj);
+    List<T> &operator=(List<T> &&obj);
     ~List();
     void PushFront(const T &val);
     void pushBack(const T &val);
@@ -248,5 +248,21 @@ void List<T>::insert(int pos, const T &val)
 template<class T>
 void List<T>::sort()
 {
-
+   if (size < 2) {
+       return;
+   }
+    bool swapped = true;
+    while (swapped) {
+        swapped = false;
+        auto cur = first;
+        while (cur->getNext() != nullptr) {
+            if (cur->getData() > cur->getNext()->getData()) {
+                auto tmp = cur->getNext()->getData();
+                cur->getNext()->setData(cur->getData());
+                cur->setData(tmp);
+                swapped = true;
+            }
+            cur = cur->getNext();
+        }
+    }
 }
