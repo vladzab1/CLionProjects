@@ -131,5 +131,7 @@ add_executable(P26_12_11_yr_ex1 P26_12_11_yr_ex1/main.cpp
 add_executable(P26_12_11_yr_ex2 P26_12_11_yr_ex2/main.cpp
         P26_12_11_yr_ex2/Employee.cpp
         P26_12_11_yr_ex2/Employee.h)
+add_executable(P26_12_12_yr_ex1 P26_12_12_yr_ex1/main.cpp)
+add_executable(P26_12_12_yr_ex2 P26_12_12_yr_ex2/main.cpp)
 
 
